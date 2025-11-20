@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>MDU ITE130 Studentwebb</title>
+	<style>
+		body {
+			font-family: 'Segoe UI', Arial, sans-serif;
+			background: #ede6da;
+			margin: 0;
+		}
+		.taskbar {
+			background: #022000;
+			color: #e5541b;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			padding: 0 32px;
+			height: 56px;
+			box-shadow: 0 2px 8px xrgba(3, 18, 0, 0.07);
+		}
+		.taskbar .logo {
+			font-weight: bold;
+			font-size: 1.2em;
+			letter-spacing: 1px;
+		}
+		.taskbar nav {
+			display: flex;
+			gap: 24px;
+		}
+		.taskbar nav a {
+			
+			color: #ff4800;
+			text-decoration: none;
+			font-size: 1em;
+			transition: color 0.2s;
+		}
+		.taskbar nav a:hover {
+			color: #ffffff;
+		}
+		.container {
+			max-width: 900px;
+			margin: 40px auto;
+			background: #ffffff;
+			border-radius: 10px;
+			box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+			padding: 32px;
+		}
+		h1 {
+			text-align: center;
+			color: #ff4800;
+			font-size: 2.3em;
+			margin-bottom: 18px;
+		}
+		.images {
+			display: flex;
+			gap: 24px;
+			justify-content: center;
+			margin-top: 32px;
+		}
+		.images img {
+			width: 240px;
+			height: 160px;
+			object-fit: cover;
+			border-radius: 8px;
+			border: 2px solid #00336633;
+			background: #e0e7ef;
+		}
+		.caption {
+			text-align: center;
+			font-size: 1em;
+			color: #003366;
+			margin-top: 8px;
+		}
+		.reviews {
+			margin-top: 40px;
+			text-align: center;
+		}
+		.reviews h2 {
+			color: #ff4800;
+		}
+		.review {
+			border: 1px solid #000000;
+			border-radius: 8px;
+			padding: 16px;
+			margin: 16px auto;
+			max-width: 600px;
+			background-color: #022000;
+		}
+		.git-fact-box {
+			border: 2px solid #022000;
+			border-radius: 10px;
+			padding: 20px;
+			margin: 40px auto;
+			max-width: 800px;
+			background-color: #ffffff;
+			color: var(--git-text-color, #000000);
+		}
+		.git-fact-box h2 {
+			margin-top: 0;
+			color: var(--git-title-color, #022000);
+		}
+		.git-fact-box ul {
+			margin: 10px 0;
+			padding: 0;
+			list-style: none;
+			text-align: left;
+		}
+	</style>
+</head>
+<body>
+	<div class="taskbar">
+		<div class="logo">MDU ITE130</div>
+		<nav>
+			<a href="#">Start</a>
+			<a href="#">Om kursen</a>
+			<a href="#">Kontakt</a>
+		</nav>
+	</div>
+	<div class="container">
+		<h1>Välkommen till ITE130 på MDU</h1>
+		<p style="text-align:center; font-size:1.1em; color:#ffffff;">Den här sidan är för dig som är student på kursen ITE130 vid Mälardalens universitet. Här hittar du information om kursen och kan se bilder från campusmiljön.</p>
+		<div class="images">
+			<div>
+				<img src="mdu1.jpg" alt="MDU Campus 1" id="campus-img-1">
+				<div class="caption">Bild på campus</div>
+			</div>
+			<div>
+				<img src="mdu2.jpg" alt="MDU Campus 2" id="campus-img-2">
+				<div class="caption">Bild inuti campus</div>
+			</div>
+			<div>
+				<img src="mdu3.jpg" alt="MDU Campus 3" id="campus-img-3">
+				<div class="caption">Bild inuti campus</div>
+			</div>
+		</div>
+	</div>
+	<div class="reviews" style="margin-top: 40px; text-align: center;">
+		<h2 style="color: #ff4800;">Vad studenter säger</h2>
+		<div class="review">
+			<p style="font-style: italic; color: #ffffff;">"Fantastisk kurs! Jag lärde mig så mycket." - Anna</p>
+		</div>
+		<div class="review">
+			<p style="font-style: italic; color: #ffffff;">"Lärarna är verkligen engagerade och hjälpsamma." - Erik</p>
+		</div>
+		<div class="review">
+			<p style="font-style: italic; color: #ffffff;">"En av de bästa upplevelserna under min studietid." - Maria</p>
+		</div>
+	</div>
+	<div class="git-fact-box">
+		<h2>Fakta om Git</h2>
+		<p>Git är ett distribuerat versionshanteringssystem som används för att spåra ändringar i källkod under utveckling. Det skapades av Linus Torvalds 2005 och är idag ett av de mest populära verktygen för versionskontroll.</p>
+		<ul>
+			<li>Git gör det enkelt att samarbeta i team genom att hantera olika versioner av kod.</li>
+			<li>Det används ofta tillsammans med plattformar som GitHub och GitLab.</li>
+			<li>Med Git kan du skapa grenar för att utveckla nya funktioner utan att påverka huvudkoden.</li>
+		</ul>
+	</div>
+</body>
+</html>
